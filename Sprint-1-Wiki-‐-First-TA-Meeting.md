@@ -9,9 +9,11 @@
 - We want to have bare bones UI layout, but not too bare where the layout is too hard for the user to navigate. 
 
 ## Work Hours
-- 8 hours each person per week.
-- Everyone is available to work everyday and we'll just work around our schedule.
-- The work will be distributed equally.
+- 8 hours/week x 4 weeks = 32 hours per student
+- Approximately 24 project hours per student per sprint
+- 6 members x 24 hours = 144 total person-hours
+- Team members will coordinate their work around their individual schedules
+- The work will be distributed equally across the team.
 
 ## Tasks
 - Create and initialize repository
